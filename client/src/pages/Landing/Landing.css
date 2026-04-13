@@ -1,0 +1,73 @@
+.hero{
+    display: flex;
+    align-items: center;           /* horizontal center */
+    justify-content: center;       /* vertical center */
+    text-align: center;
+    background-color: black;
+    min-height: 100vh;             /* full screen height */
+    padding: 2rem;
+}
+
+/* Image inside hero */
+
+   .hero img{
+    width: 350px;
+    max-width: 100%;
+}
+
+
+/* Heading */
+.intro-text h1{
+    font-size: 3rem;
+    color: white;                  /* visible on black */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Paragraph */
+.intro-text p{
+    color: #dcdcdc;                /* soft white */
+    margin-top: 10px;
+    font-size: 1.1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Taglines */
+.tagline1{
+    color: aquamarine;
+}
+
+.tagline2{
+    color: turquoise;
+}
+
+/* Buttons */
+.btn{
+    margin-top: 1.2rem;
+    display: inline-block;
+    padding: 0.8rem 1.2rem;
+    border: none;
+    font-size: 1rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Button colors */
+.red{
+    background-color: #00c853;   /* bright green */
+    margin-right: 1rem;
+    color: white;
+}
+
+.red:hover{
+    background-color: #00a844;
+}
+
+.blue{
+    background-color: #ff4d4d;
+    color: white;
+}
+
+.blue:hover{
+    background-color: crimson;
+}
